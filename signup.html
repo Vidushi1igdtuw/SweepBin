@@ -1,0 +1,76 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8" /> 
+    <title>Signup - Smart Home</title> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /> 
+    <link rel="stylesheet" href="signup.css" /> 
+</head> 
+<body class="space-body"> 
+    <header class="top-nav"> 
+    <div class="logo">SweepBin</div> 
+    
+  </header>
+    <main class="signup-main"> 
+        <section class="hero-text"> 
+            <span class="badge-top">SweepBin</span> 
+            <h1>Create your <span>Account</span></h1> 
+            <p> Sign up to experience smarter waste segregation and cleaner surroundings.</p> 
+        </section>
+<section class="signup-card">
+  <h2>Signup</h2>
+
+  <form class="signup-form" id="signup-form">
+    <label>
+      Full Name
+      <input
+        type="text"
+        id="signup-name"
+        placeholder="Enter your name"
+        required
+      />
+    </label>
+
+    <label>
+      Email
+      <input
+        type="email"
+        id="signup-email"
+        placeholder="Enter your email"
+        required
+      />
+    </label>
+
+    <label>
+      Password
+      <input
+        type="password"
+        id="signup-password"
+        placeholder="Create a password"
+        required
+      />
+    </label>
+
+    <label>
+      Confirm Password
+      <input
+        type="password"
+        id="signup-confirm"
+        placeholder="Repeat your password"
+        required
+      />
+    </label>
+
+    <button type="submit" class="btn-signup">Create Account</button>
+
+    <p class="footer-text">
+      Already have an account?
+      <a href="login.html">Login</a>
+    </p>
+  </form>
+</section>
+</main> 
+<script src="auth.js"></script> 
+</body> 
+</html>
+

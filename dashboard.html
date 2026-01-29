@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SweepBin Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+    <div class="logo">SWEEPBIN</div>
+    <ul class="nav-links">
+        <li><a href="about.html">About</a></li>
+        <li class="active"><a href="#">Dashboard</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="chatbot.html">Chatbot</a></li>
+        <li><a href="history.html">History</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Dashboard -->
+<section class="dashboard">
+    <h1>SweepBin Dashboard</h1>
+    <p class="subtitle">Live waste segregation and cleaning system status</p>
+
+    <!-- Cards -->
+    <div class="cards">
+        <div class="card">
+            <h3>Bin Status</h3>
+            <p id="binStatus" class="status active">Operational</p>
+        </div>
+
+        <div class="card">
+            <h3>Wet Waste Level</h3>
+            <p id="wetLevel">60%</p>
+        </div>
+
+        <div class="card">
+            <h3>Dry Waste Level</h3>
+            <p id="dryLevel">40%</p>
+        </div>
+
+        <div class="card">
+            <h3>Vacuum Cleaner</h3>
+            <p id="vacuumStatus" class="status active">Active</p>
+        </div>
+
+        <div class="card">
+            <h3>Surrounding Cleanliness</h3>
+            <p id="cleanliness">Good</p>
+        </div>
+
+        <div class="card">
+            <h3>Alerts</h3>
+            <p id="alertText">No alerts</p>
+        </div>
+    </div>
+
+    <!-- Controls -->
+    <div class="controls">
+        <button onclick="startVacuum()">Start Vacuum</button>
+        <button onclick="stopVacuum()">Stop Vacuum</button>
+        <button onclick="emptyBin()">Empty Bin</button>
+    </div>
+
+    <!-- Graphs -->
+    <section class="graphs">
+        <h2>Waste & Cleaning Analytics</h2>
+        <div class="graph-container">
+            <canvas id="wasteGraph"></canvas>
+            <canvas id="cleaningGraph"></canvas>
+        </div>
+    </section>
+
+</section>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

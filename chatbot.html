@@ -1,0 +1,45 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+  <meta charset="UTF-8" /> 
+  <title>Home Chatbot</title> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" /> 
+  <link rel="stylesheet" href="chatbot.css" /> 
+</head> 
+<body class="space-body"> 
+  <header class="top-nav"> 
+    <div class="logo">SweepBin</div> 
+    <nav> 
+      <a href="about.html">About</a>
+      <a href="dashboard.html">Dashboard </a>
+ 
+      <a href="team.html">Team</a> 
+      <a href="chatbot.html">Chatbot</a> 
+      <a href="history.html">History</a>
+      <a href="contact.html">Contact</a> 
+    </nav> 
+  </header>
+  <main class="chat-main"> 
+    <section class="chat-card"> 
+      <h1>SMART BOT</h1>
+  <div id="chat-window" class="chat-window">
+    <!-- Messages will appear here -->
+  </div>
+
+  <form id="chat-form" class="chat-input-row">
+    <input
+      id="chat-input"
+      type="text"
+      placeholder="Ask the bot something..."
+      autocomplete="off"
+      required
+    />
+    <button type="submit">Send</button>
+  </form>
+</section>
+</main> 
+<script src="chatbot.js">
+</script> 
+</body> 
+</html>
+

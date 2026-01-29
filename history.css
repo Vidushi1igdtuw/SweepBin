@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #020b1f, #071b3a);
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #020c24;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #cfd8ff;
+    text-decoration: none;
+}
+
+.nav-links .active a {
+    color: #00bfff;
+}
+
+/* History Section */
+.history {
+    padding: 40px;
+}
+
+.history h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #9bb4ff;
+    margin-bottom: 30px;
+}
+
+/* Graphs */
+.graphs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+canvas {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    padding: 20px;
+}
+
+/* Table */
+.history-table {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background: rgba(0, 191, 255, 0.15);
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+}
+
+th {
+    color: #00bfff;
+}
+
+tr:not(:last-child) {
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.status-success {
+    color: #00ff99;
+}
+
+.status-warning {
+    color: #ffcc00;
+}
+
+.status-info {
+    color: #00bfff;
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SweepBin History</title>
+    <link rel="stylesheet" href="history.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">SWEEPBIN</div>
+    <ul class="nav-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="chatbot.html">Chatbot</a></li>
+        <li class="active"><a href="#">History</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="history">
+    <h1>System History</h1>
+    <p class="subtitle">Weekly waste collection and cleaning performance</p>
+
+    <!-- Graphs -->
+    <div class="graphs">
+        <canvas id="wasteHistoryGraph"></canvas>
+        <canvas id="vacuumHistoryGraph"></canvas>
+    </div>
+
+    <!-- Table -->
+    <div class="history-table">
+        <table>
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Time</th>
+                    <th>Event</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody id="historyData"></tbody>
+        </table>
+    </div>
+</section>
+
+<script src="history.js"></script>
+</body>
+</html>
