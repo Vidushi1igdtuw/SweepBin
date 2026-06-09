@@ -46,7 +46,7 @@ e.preventDefault();
   users.push({ name, email, password: pass });
   saveUsers(users);
   alert("Signup successful! You can now login.");
-  window.location.href = "login.html";
+  window.location.href = "index.html";
 });
 }
 
